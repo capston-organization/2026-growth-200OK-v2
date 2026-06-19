@@ -13,6 +13,7 @@
 | **대상 사용자** | 영어를 학습하고 싶은 초/중등 학생 |
 | **핵심 기능** | AI 문제 생성, Phaser 게임 플레이, 학습 분석, 복습 게임 |
 | **저장소** | `git clone` 후 Gradle Wrapper·npm으로 빌드·실행 가능 |
+| **배포된 URL** | [Click >> Learning Village](https://2026-growth-front-deploy.vercel.app/) |
 
 ---
 
